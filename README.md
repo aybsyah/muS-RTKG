@@ -345,8 +345,7 @@ If you use this repository, please cite the corresponding paper:
 ```bibtex
 @article{yahyaoui2026musrtkg,
   title   = {muS-RTKG: Runtime Temporal Knowledge Graphs for Microservice Observability},
-  author  = {Yahyaoui, Aymen and others},
-  journal = {Under review},
+  author  = {Aymen Yahyaoui, Mourad Messadi, Hugo Pascual Adána, Juan Carlos Dueñasa and Félix Cuadrado},
   year    = {2026}
 }
 ```
