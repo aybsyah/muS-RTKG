@@ -1,0 +1,8 @@
+# Dependencies inferred from the recovered Python imports.
+# Not a historical, tested lockfile; older Pandas options are used.
+pandas>=1.5,<3
+numpy
+python-dateutil
+pytz
+kubernetes
+prometheus-api-client

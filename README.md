@@ -124,6 +124,29 @@ llm_temporal_graph_rag/results/
 
 ---
 
+## Failure Injection and Experimentation
+
+The failure injection module supports controlled
+fault-injection experiments in Kubernetes-based
+microservice systems, with a dedicated Train Ticket pipeline.
+
+Supported failure scenarios:
+
+- CPU Hog
+- Memory Stress
+- Network Delay
+- Packet Loss
+
+The module integrates workload generation, failure injection,
+resource monitoring, communication metrics, Kubernetes events,
+experiment metadata, and dataset aggregation.
+
+The generated datasets can be used as input for the
+RTKG generation and root-cause analysis modules.
+
+For implementation details, prerequisites and execution
+instructions, see the [Failure Injection documentation](failure_injection/README.md).
+
 ## Repository Structure
 
 ```text
@@ -133,6 +156,12 @@ llm_temporal_graph_rag/results/
 │   └── figures/
 │       ├── model_architecture_with_layers.png
 │       └── rtkg_example.png
+│
+├── failure_injection/
+│   ├── README.md
+│   ├── requirements.txt
+│   ├── train_ticket/
+│   └── legacy/
 │
 ├── rtkg_generation/
 │   ├── README.md
