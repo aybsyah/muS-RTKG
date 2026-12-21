@@ -10,8 +10,19 @@ are unchanged.
 | Path | Purpose |
 | --- | --- |
 | [train_ticket/](train_ticket/) | Dedicated Train Ticket experimental pipeline |
+| [online_boutique/](online_boutique/) | Dedicated Online Boutique experimental pipeline |
 | [legacy/](legacy/) | Historical runner and aggregation variants retained for reproducibility |
 | [requirements.txt](requirements.txt) | Python dependencies for this module |
+
+## Online Boutique workflow
+
+The Online Boutique example supports controlled failure injection,
+workload orchestration, HTTP/gRPC communication monitoring,
+resource metrics, Kubernetes events, and dataset aggregation.
+
+- Entry point: \`online_boutique/injection-online-boutique.sh\`
+- Communication collector: \`communication_by_start_end_ns2.py\`
+- Documentation: [Online Boutique example](online_boutique/README.md)
 
 ## Train Ticket workflow
 
