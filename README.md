@@ -128,7 +128,7 @@ llm_temporal_graph_rag/results/
 
 The failure injection module supports controlled
 fault-injection experiments in Kubernetes-based
-microservice systems, with a dedicated Train Ticket pipeline.
+microservice systems, with dedicated Train Ticket and Online Boutique pipelines.
 
 Supported failure scenarios:
 
@@ -161,6 +161,7 @@ instructions, see the [Failure Injection documentation](failure_injection/README
 │   ├── README.md
 │   ├── requirements.txt
 │   ├── train_ticket/
+│   ├── online_boutique/
 │   └── legacy/
 │
 ├── rtkg_generation/
